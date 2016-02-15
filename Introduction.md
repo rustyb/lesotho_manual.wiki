@@ -5,5 +5,5 @@
 3. Advanced use of OSM (JOSM)
 4. Online Engagement
     - Your OSM user profile
-    - Social Media
+    - [Social Media](./Social-Media)
     - The wordpress blog
