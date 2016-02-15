@@ -7,3 +7,6 @@
     - Your OSM user profile
     - [Social Media](./Social-Media)
     - The wordpress blog
+    - Wikiprofile
+5. Tech Support
+
