@@ -3,4 +3,7 @@
 1. [Using Markdown](./Markdown)
 2. Getting Started with OSM (ID)
 3. Advanced use of OSM (JOSM)
-4. Social Media online engagement
+4. Online Engagement
+    - Your OSM user profile
+    - Social Media
+    - The wordpress blog
