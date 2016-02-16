@@ -7,12 +7,12 @@
     - APPs
     - Non APPs
 5. Online Engagement
-    - Your OSM user profile
-    - [Social Media](./Social-Media)
+    - [Your OSM user profile] (http://www.openstreetmap.org/user/stanley%20makhanya)
+    - [Social Media] (https://twitter.com/search?src=typd&q=%23maplesotho)
     - The wordpress blog
 6. OSM Quality Assurance
     - [Keepright] (http://keepright.ipax.at/report_map.php)
-    - OSM Inspector
+    - [OSM Inspector] (http://tools.geofabrik.de/osmi/)
     - JOSM validator
 7. Tasks
     - [Task #597 Urban Lesotho Base] (http://tasks.hotosm.org/project/597)
