@@ -29,6 +29,19 @@ FROM  planet_osm_polygon
 WHERE admin_level = '5' and name = 'Thaba-Tseka District'
 )))
 ```
+
+A faster way to do it!
+
+```sql
+CREATE TABLE dis_buildings AS (
+SELECT building, way 
+FROM planet_osm_polygon
+WHERE building is not null and ST_Within(ST_Centroid(way), (SELECT way
+FROM  planet_osm_polygon
+WHERE admin_level = '5' and name = 'Thaba-Tseka District'
+)))
+```
+
 Create a buffer
 ```sql
 SELECT highway, ST_Buffer (way,20)
