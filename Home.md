@@ -1,12 +1,8 @@
 **Welcome to the lesotho_manual wiki!**
 
-# Test Header
+> hello
 
-
-## Test 2
-
-
-### Test 3
+hello
 
 1. [Using Markdown]()
 2. Getting Started with OSM (ID)
