@@ -13,7 +13,7 @@
 6. OSM Quality Assurance
     - [Keepright] (http://keepright.ipax.at/report_map.php)
     - [OSM Inspector] (http://tools.geofabrik.de/osmi/)
-    - JOSM validator
+    - [JOSM validator] (http://wiki.openstreetmap.org/wiki/JOSM/Validator)
 7. Tasks
     - [Task #597 Urban Lesotho Base] (http://tasks.hotosm.org/project/597)
     - [Task #599 Rural Base] (http://tasks.hotosm.org/project/599) 
