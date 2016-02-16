@@ -47,6 +47,12 @@ FROM dis_roads
 GROUP BY highway)
 ```
 
+Run this to make the following run faster
+
+```sql
+CREATE INDEX dis_buildings_index ON dis_buildings USING GIST (way);
+CREATE INDEX buffer_index ON road_buffer USING GIST (st_union);
+```
 buildings in the road reserve
 ```sql
 CREATE TABLE b_in_reserve AS (
