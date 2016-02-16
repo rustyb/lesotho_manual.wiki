@@ -44,7 +44,8 @@ WHERE admin_level = '5' and name = 'Thaba-Tseka District'
 
 Create a buffer
 ```sql
+CREATE TABLE road_buffer AS (
 SELECT highway, ST_Union (ST_Buffer (way,20))
 FROM dis_roads
-GROUP BY highway
+GROUP BY highway)
 ```
