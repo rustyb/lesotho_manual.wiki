@@ -11,7 +11,7 @@
     - [Social Media](./Social-Media)
     - The wordpress blog
 6. OSM Quality Assurance
-    - Keepright
+    - [Keepright] (http://keepright.ipax.at/report_map.php)
     - OSM Inspector
     - JOSM validator
 7. Tasks
