@@ -52,3 +52,4 @@ buildings in the road reserve
 SELECT db.building, db.way, highway
 FROM dis_buildings as db,road_buffer as rb 
 WHERE ST_Intersects (db.way, rb.way)
+```
