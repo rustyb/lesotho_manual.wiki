@@ -10,3 +10,8 @@
     - Your OSM user profile
     - [Social Media](./Social-Media)
     - The wordpress blog
+6. OSM Quality Assurance
+    - Keepright
+    - OSM Inspector
+    - JOSM validator
+
