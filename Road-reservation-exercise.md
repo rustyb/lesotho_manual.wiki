@@ -46,7 +46,7 @@ SELECT highway, ST_Union (ST_Buffer (way,20))
 FROM dis_roads
 GROUP BY highway)
 ```
-```
+
 buildings in the road reserve
 ```sql
 SELECT db.building, db.way, highway
