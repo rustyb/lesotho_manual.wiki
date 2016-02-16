@@ -16,3 +16,13 @@ FROM  planet_osm_polygon
 WHERE admin_level = '5' and name = 'Thaba-Tseka District'
 )))
 ```
+
+```sql
+find all buildings in the district Thaba-Tseka
+SELECT building, way 
+FROM planet_osm_polygon
+WHERE building is not null and ST_Intersects(way, (SELECT way
+FROM  planet_osm_polygon
+WHERE admin_level = '5' and name = 'Thaba-Tseka District'
+))
+```
