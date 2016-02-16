@@ -15,10 +15,7 @@ WHERE highway in ('primary','secondary') AND ST_Intersects (way, (SELECT way
 FROM  planet_osm_polygon
 WHERE admin_level = '5' and name = 'Thaba-Tseka District'
 )))
-```
-
-
-
+'''
 find all buildings in the district Thaba-Tseka
 ```sql
 CREATE TABLE dis_buildings AS (
@@ -49,3 +46,9 @@ SELECT highway, ST_Union (ST_Buffer (way,20))
 FROM dis_roads
 GROUP BY highway)
 ```
+```
+buildings in the road reserve
+```sql
+SELECT db.building, db.way, highway
+FROM dis_buildings as db,road_buffer as rb 
+WHERE ST_Intersects (db.way, rb.way)
