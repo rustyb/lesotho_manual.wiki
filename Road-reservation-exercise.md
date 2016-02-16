@@ -17,6 +17,12 @@ WHERE admin_level = '5' and name = 'Thaba-Tseka District'
 )))
 ```
 
+Create a buffer
+```sql
+SELECT highway, ST_Buffer (way,20)
+FROM dis_roads
+GROUP BY highway
+```
 
 find all buildings in the district Thaba-Tseka
 ```sql
