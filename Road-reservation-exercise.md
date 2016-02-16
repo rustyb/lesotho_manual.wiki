@@ -72,3 +72,21 @@ Number of buildings per KM of Road
 SELECT highway, count(*)
 FROM b_in_reserve
 GROUP BY highway
+```
+
+
+
+| highway   | building     | count |
+|-----------|--------------|-------|
+| secondary | house        | 67    |
+| primary   | house        | 28    |
+| primary   | shed         | 1     |
+| primary   | apartments   | 1     |
+| secondary | residential  | 9     |
+| primary   | commercial   | 5     |
+| secondary | yes          | 58    |
+| secondary | construction | 3     |
+| primary   | yes          | 71    |
+| primary   | construction | 5     |
+| secondary | hut          | 57    |
+| primary   | hut          | 33    |
