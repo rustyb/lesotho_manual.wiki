@@ -46,5 +46,4 @@ Create a buffer
 ```sql
 SELECT highway, ST_Buffer (way,20)
 FROM dis_roads
-GROUP BY highway
 ```
