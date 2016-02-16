@@ -17,12 +17,7 @@ WHERE admin_level = '5' and name = 'Thaba-Tseka District'
 )))
 ```
 
-Create a buffer
-```sql
-SELECT highway, ST_Buffer (way,20)
-FROM dis_roads
-GROUP BY highway
-```
+
 
 find all buildings in the district Thaba-Tseka
 ```sql
@@ -33,4 +28,10 @@ WHERE building is not null and ST_Intersects(way, (SELECT way
 FROM  planet_osm_polygon
 WHERE admin_level = '5' and name = 'Thaba-Tseka District'
 )))
+```
+Create a buffer
+```sql
+SELECT highway, ST_Buffer (way,20)
+FROM dis_roads
+GROUP BY highway
 ```
