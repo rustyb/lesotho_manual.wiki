@@ -60,9 +60,15 @@ SELECT db.building, db.way, rb.highway
 FROM dis_buildings as db,road_buffer as rb 
 WHERE rb.highway in ('primary','secondary')AND (ST_Intersects (db.way, rb.st_union)))
 ```
-The number of buildings per km
+The length of road in km
 ```sql
 SELECT highway, sum (ST_Length(way))/1000 AS road_km
 FROM dis_roads
 GROUP BY highway
 ```
+
+Number of buildings per KM of Road
+```sql
+SELECT highway, count(*)
+FROM b_in_reserve
+GROUP BY highway
