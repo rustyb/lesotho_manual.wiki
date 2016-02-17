@@ -22,7 +22,7 @@ Can you Identify the number of buildings that could be washed away, aka those wi
 
 > Write the explanation of the procedure and the results into this wiki.
 
-create les_water
+find all waterways in lesotho
 ```sql
 SELECT waterway,way
 FROM planet_osm_line
