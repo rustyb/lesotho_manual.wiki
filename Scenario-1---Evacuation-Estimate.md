@@ -70,7 +70,7 @@ WHERE ST_Intersects  (lb.way , rsb.st_buffer)
 
 ## Results
 
-| count | district               | type   | Total People |
+| building count | district               | type   | Total People |
 |-------|------------------------|--------|--------------|
 | 1373  | Berea District         | river  | 5492         |
 | 699   | Berea District         | stream | 2796         |
