@@ -18,4 +18,5 @@
     - [Task #597 Urban Lesotho Base] (http://tasks.hotosm.org/project/597)
     - [Task #599 Rural Base] (http://tasks.hotosm.org/project/599) 
     - [Task #894 Rural Task 2](http://tasks.hotosm.org/project/894)
-
+8. Stats
+    - [All of OSM](http://www.openstreetmap.org/stats/data_stats.html)
