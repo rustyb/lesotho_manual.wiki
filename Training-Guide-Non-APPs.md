@@ -1,4 +1,4 @@
-##PROCEDURE FOR TRAINING NON-ASSISTANT PHYSICAL PLANNERS##
+###PROCEDURE FOR TRAINING NON-ASSISTANT PHYSICAL PLANNERS###
 
 OVERVIEW & PURPOSE
 The purpose of mapping Lesotho is to get a very well updated basemap database for the country. Not only trained mappers are allowed to map but everyone can contribute.  All that should be done is introduce each and everyone to OSM,  make them see reason why they should map and
