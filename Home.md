@@ -9,7 +9,7 @@
 5. Online Engagement
     - [Your OSM user profile] (https://wiki.openstreetmap.org/wiki/User_Page_Design)
     - [Social Media] (https://twitter.com/search?src=typd&q=%23maplesotho)
-    - The wordpress blog
+    - The wordpress [blog](https://maplesotho.wordpress.com/)
 6. OSM Quality Assurance
     - [Keepright] (http://keepright.ipax.at/report_map.php)
     - [OSM Inspector] (http://tools.geofabrik.de/osmi/)
