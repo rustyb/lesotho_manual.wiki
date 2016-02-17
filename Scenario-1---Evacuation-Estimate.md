@@ -55,6 +55,7 @@ FROM les_waterways
 ```
 IF YOU WANT THE QUERY TO RUN REALLY FAST
 ```sql
+DROP INDEX IF EXISTS buffer_index;
 CREATE INDEX les_waterways_index ON les_waterways USING GIST (way);
-CREATE INDEX buffer_index ON les_waterways USING GIST (st_union);
+CREATE INDEX buffer_index ON les_waterways USING GIST (way);
 ```
