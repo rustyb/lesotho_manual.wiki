@@ -4,17 +4,17 @@ OVERVIEW & PURPOSE
 The purpose of mapping Lesotho is to get a very well updated basemap database for the country. Not only trained mappers are allowed to map but everyone can contribute.  All that should be done is introduce each and everyone to OSM,  make them see reason why they should map and
 help them create OSM accounts.
 
-  
- ####SIX STEPS TO FOLLOW####
+###SIX STEPS TO FOLLOW###
 1.  PREPARATION
-1.  ORIENTATION 
-1.  DEMONSTRATION
-1.  PROGRESSION
-1.  CONTINUITY
+2.  ORIENTATION 
+3.  DEMONSTRATION
+4.  REINFORCEMENT
+5.  PROGRESSION
+6.  CONTINUITY
 
 STEP#1 PREPARATION
 -carryout a research about the group of people to be trained and study their behaviour towards mapping
--Set up all the equipment and logistics that are going to be used during the training. For example, venue, overhead projector, extension cords, internet connection which should be checked the day before training to avoid any complications that may arise so that they can be fixed beforehand.
+-Set up all the equipment and logistics that are going to be used during the training. For example, venue, overhead projector, extension cords, internet connection which should be checked the day before training to avoid any complications that may arise so that they can be fixed beforehand
 
 STEP#2 ORIENTATION
 -Explain what a map is, then what OSM, its importance and why everyone should be engaged in mapping
