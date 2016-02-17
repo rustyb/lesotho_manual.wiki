@@ -14,6 +14,8 @@ You must identify the buildings in each zone each evacuation zone.
 Estimate people based on building count. Think about What is your average household size? 2.2 - could this be used 
 for to estimate the number of people?
 
+
+
 Could you estimate based on the fact that almost all bridges would be cut off where would the areas most likely be cut off from the rest of the Lesotho?
 
 Can you Identify the number of buildings that could be washed away, aka those within 15m of rivers only?
@@ -66,3 +68,27 @@ FROM les_buildings as lb, river_stream_buffer as rsb
 WHERE ST_Intersects  (lb.way , rsb.st_buffer)
 ```
 
+## Results
+
+| count | district               | type   | Total People |
+|-------|------------------------|--------|--------------|
+| 1373  | Berea District         | river  | 5492         |
+| 699   | Berea District         | stream | 2796         |
+| 2110  | Butha-Buthe District   | river  | 8440         |
+| 1407  | Butha-Buthe District   | stream | 5628         |
+| 3377  | Leribe District        | river  | 13508        |
+| 2350  | Leribe District        | stream | 9400         |
+| 713   | Mafeteng District      | river  | 2852         |
+| 411   | Mafeteng District      | stream | 1644         |
+| 2148  | Maseru District        | river  | 8592         |
+| 1418  | Maseru District        | stream | 5672         |
+| 802   | Mohale's Hoek District | river  | 3208         |
+| 764   | Mohale's Hoek District | stream | 3056         |
+| 1612  | Mokhotlong District    | river  | 6448         |
+| 1394  | Mokhotlong District    | stream | 5576         |
+| 1646  | Qacha's Nek District   | river  | 6584         |
+| 646   | Qacha's Nek District   | stream | 2584         |
+| 1797  | Quthing District       | river  | 7188         |
+| 896   | Quthing District       | stream | 3584         |
+| 2240  | Thaba-Tseka District   | river  | 8960         |
+| 1930  | Thaba-Tseka District   | stream | 7720         |
