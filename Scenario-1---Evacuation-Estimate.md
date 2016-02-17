@@ -41,10 +41,14 @@ WHERE building is not NULL)
 ```
 create a buffer of waterways
 ```sql
-CREATE TABLE river_buffer15 AS (
-SELECT waterway, ST_Buffer (way, 15)
-FROM Les_waterways
-WHERE waterway = 'river' )
+create table river_buffers as (
+	select waterway, 
+			st_buffer(way, 
+					CASE WHEN waterway = 'river' THEN 200 
+					WHEN waterway = 'stream' THEN 50 END,
+					5)
+	from les_waterways where ST_length(way) > 1000
+);
 ```
 * help for the above http://gis.stackexchange.com/questions/133958/use-st-buffer-with-a-conditional-distance-based-
 on-an-attribute
