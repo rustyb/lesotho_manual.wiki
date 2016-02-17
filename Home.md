@@ -5,7 +5,7 @@
 3. Advanced use of OSM (JOSM)
 4. Face to face Training Guide
     - APPs
-    - Non APPs
+    - [Non APPs](https://github.com/rustyb/lesotho_manual/wiki/Training-Guide-Non-APPs)
 5. Online Engagement
     - [Your OSM user profile] (https://wiki.openstreetmap.org/wiki/User_Page_Design)
     - [Social Media] (https://twitter.com/search?src=typd&q=%23maplesotho)
