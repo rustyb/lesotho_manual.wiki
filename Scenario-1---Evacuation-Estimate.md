@@ -30,4 +30,8 @@ FROM planet_osm_line
 WHERE waterway in ('river', 'stream'))
 
 ```
-
+find all the building in lesotho
+```sql
+SELECT building, way
+FROM planet_osm_polygon
+WHERE building is not NULL
