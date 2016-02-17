@@ -39,7 +39,8 @@ WHERE building is not NULL)
 ```
 create a buffer of waterways
 ```sql
+CREATE TABLE river_buffer15 AS (
 SELECT waterway, ST_Buffer (way, 15)
 FROM Les_waterways
-WHERE waterway = 'river' 
+WHERE waterway = 'river' )
 ```
