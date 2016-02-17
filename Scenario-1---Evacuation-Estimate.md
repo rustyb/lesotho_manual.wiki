@@ -37,3 +37,9 @@ SELECT building, way
 FROM planet_osm_polygon
 WHERE building is not NULL)
 ```
+create a buffer of waterways
+```sql
+SELECT waterway, ST_Buffer (way, 15)
+FROM Les_waterways
+WHERE waterway = 'river' 
+```
