@@ -11,7 +11,8 @@ The army has asked you to help **INSERT DISTRICT** by estimating the number of p
 
 You must identify the buildings in each zone each evacuation zone.
 
-Estimate people based on building count. Think about What is your average household size? 2.2 - could this be used for to estimate the number of people?
+Estimate people based on building count. Think about What is your average household size? 2.2 - could this be used 
+for to estimate the number of people?
 
 Could you estimate based on the fact that almost all bridges would be cut off where would the areas most likely be cut off from the rest of the Lesotho?
 
@@ -20,3 +21,12 @@ Can you Identify the number of buildings that could be washed away, aka those wi
 <hr>
 
 > Write the explanation of the procedure and the results into this wiki.
+
+create les_water
+```sql
+SELECT waterway,way
+FROM planet_osm_line
+WHERE waterway in ('river', 'stream')
+
+```
+
