@@ -24,9 +24,10 @@ Can you Identify the number of buildings that could be washed away, aka those wi
 
 find all waterways in lesotho
 ```sql
+CREATE TABLE les_waterways AS (
 SELECT waterway,way
 FROM planet_osm_line
-WHERE waterway in ('river', 'stream')
+WHERE waterway in ('river', 'stream'))
 
 ```
 
