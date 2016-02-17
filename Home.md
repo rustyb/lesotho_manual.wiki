@@ -4,7 +4,7 @@
 2. Getting Started with OSM (ID)
 3. Advanced use of OSM (JOSM)
 4. Face to face Training Guide
-    - APPs
+    - [APPs](https://github.com/rustyb/lesotho_manual/wiki/PROCEDURE-FOR-ASSISTANT-PHYSICAL-PLANNERS)
     - [Non APPs](https://github.com/rustyb/lesotho_manual/wiki/Training-Guide-Non-APPs)
 5. Online Engagement
     - [Your OSM user profile] (https://wiki.openstreetmap.org/wiki/User_Page_Design)
