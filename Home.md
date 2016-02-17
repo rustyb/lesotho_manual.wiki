@@ -20,4 +20,6 @@
     - [Task #894 Rural Task 2](http://tasks.hotosm.org/project/894)
 8. Stats
     - [All of OSM](http://www.openstreetmap.org/stats/data_stats.html)
+    - [Your heatmap](http://yosmhm.neis-one.org/#)
+    - [OSM fight](http://osmfight.neis-one.org/)
      
