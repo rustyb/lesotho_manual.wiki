@@ -50,7 +50,7 @@ on-an-attribute
 create buffers for stream and river
 ```sql
 CREATE TABLE river_stream_buffer AS (
-SELECT waterway, ST_Buffer (way, CASE WHEN waterway = 'river' THEN 200 WHEN waterway = 'stream' THEN 50 END)
+SELECT waterway, ST_Union (ST_Buffer (way, CASE WHEN waterway = 'river' THEN 200 WHEN waterway = 'stream' THEN 50 END))
 FROM les_waterways
 ```
 IF YOU WANT THE QUERY TO RUN REALLY FAST
