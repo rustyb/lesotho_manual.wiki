@@ -5,12 +5,12 @@ The purpose of mapping Lesotho is to get a very well updated basemap database fo
 help them create OSM accounts.
 
   
- SIX STEPS TO FOLLOW
- PREPARATION
- ORIENTATION1. 
- DEMONSTRATION
- PROGRESSION
- CONTINUITY
+ >SIX STEPS TO FOLLOW
+ >PREPARATION
+ >ORIENTATION1. 
+ >DEMONSTRATION
+ >PROGRESSION
+ >CONTINUITY
 
 STEP#1 PREPARATION
 -carryout a research about the group of people to be trained and study their behaviour towards mapping
