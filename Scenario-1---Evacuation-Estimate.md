@@ -44,4 +44,11 @@ SELECT waterway, ST_Buffer (way, 15)
 FROM Les_waterways
 WHERE waterway = 'river' )
 ```
-* help for the above http://gis.stackexchange.com/questions/133958/use-st-buffer-with-a-conditional-distance-based-on-an-attribute
+* help for the above http://gis.stackexchange.com/questions/133958/use-st-buffer-with-a-conditional-distance-based-
+on-an-attribute
+
+create buffers for stream and river
+```sql
+SELECT waterway ST_Buffer (way, CASE WHEN waterway = 'river' THEN 200 WHEN waterway = 'stream' THEN 50 END)
+FROM les_waterways
+```
