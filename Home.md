@@ -20,3 +20,4 @@
     - [Task #894 Rural Task 2](http://tasks.hotosm.org/project/894)
 8. Stats
     - [All of OSM](http://www.openstreetmap.org/stats/data_stats.html)
+     
