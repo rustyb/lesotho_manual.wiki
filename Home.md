@@ -7,7 +7,7 @@
     - APPs
     - Non APPs
 5. Online Engagement
-    - [Your OSM user profile] (http://www.openstreetmap.org/user)
+    - [Your OSM user profile] (https://wiki.openstreetmap.org/wiki/User_Page_Design)
     - [Social Media] (https://twitter.com/search?src=typd&q=%23maplesotho)
     - The wordpress blog
 6. OSM Quality Assurance
