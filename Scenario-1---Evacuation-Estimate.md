@@ -49,7 +49,12 @@ on-an-attribute
 
 create buffers for stream and river
 ```sql
-CREATE TABLE river_stream_buffer AS(
+CREATE TABLE river_stream_buffer AS (
 SELECT waterway, ST_Buffer (way, CASE WHEN waterway = 'river' THEN 200 WHEN waterway = 'stream' THEN 50 END)
 FROM les_waterways
+```
+IF YOU WANT THE QUERY TO RUN REALLY FAST
+```sql
+CREATE INDEX les_waterways_index ON les_waterways USING GIST (way);
+CREATE INDEX buffer_index ON les_waterways USING GIST (st_union);
 ```
