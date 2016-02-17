@@ -1,9 +1,5 @@
 **Welcome to the lesotho_manual wiki!**
 
-> hello
-
-hello
-
 1. [Using Markdown]()
 2. Getting Started with OSM (ID)
 3. Advanced use of OSM (JOSM)
