@@ -61,7 +61,7 @@ CREATE INDEX buffer_index ON les_waterways USING GIST (way);
 ```
 find all buildings in the zone
 ```sql
-SELECT lb.building, lb.way, bl.waterway
+SELECT lb.building, lb.way, rsb.waterway
 FROM les_buildings as lb, river_stream_buffer as rsb
 WHERE rsb.waterway in ('river', 'stream') AND (ST_Intersects (lb.building, lb.way ))
 ```
