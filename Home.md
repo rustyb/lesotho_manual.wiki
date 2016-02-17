@@ -7,7 +7,7 @@
     - APPs
     - Non APPs
 5. Online Engagement
-    - [Your OSM user profile] (http://www.openstreetmap.org/user/stanley%20makhanya)
+    - [Your OSM user profile] (http://www.openstreetmap.org/user)
     - [Social Media] (https://twitter.com/search?src=typd&q=%23maplesotho)
     - The wordpress blog
 6. OSM Quality Assurance
