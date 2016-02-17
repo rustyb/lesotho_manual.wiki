@@ -59,3 +59,9 @@ DROP INDEX IF EXISTS buffer_index;
 CREATE INDEX les_waterways_index ON les_waterways USING GIST (way);
 CREATE INDEX buffer_index ON les_waterways USING GIST (way);
 ```
+find all buildings in the zone
+```sql
+SELECT lb.building, lb.way, bl.highway
+FROM les_buildings as lb, les_buffer as bl
+WHERE bl.highway in ('river', 'stream') AND (ST_Intersects (lb.building, lb.way ))
+
