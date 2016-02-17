@@ -32,7 +32,8 @@ WHERE waterway in ('river', 'stream'))
 ```
 find all the building in lesotho
 ```sql
+CREATE TABLE les_buildings AS (
 SELECT building, way
 FROM planet_osm_polygon
-WHERE building is not NULL
+WHERE building is not NULL)
 ```
