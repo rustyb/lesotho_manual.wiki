@@ -35,3 +35,4 @@ find all the building in lesotho
 SELECT building, way
 FROM planet_osm_polygon
 WHERE building is not NULL
+```
