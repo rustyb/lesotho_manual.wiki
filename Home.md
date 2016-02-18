@@ -1,6 +1,6 @@
 **Welcome to the lesotho_manual wiki!**
 
-1. [Using Markdown]()
+1. [Using Markdown](https://en.wikipedia.org/wiki/Markdown)
 2. [Getting Started with OSM - Id](https://github.com/rustyb/lesotho_manual/wiki/Getting-Started-with-OSM)
 3. Advanced use of OSM (JOSM)
     - [Advanced editing](http://wiki.openstreetmap.org/wiki/JOSM/Advanced_editing)
