@@ -1,0 +1,1 @@
+This is mainly about Basotho Assistant Physical Planners(APPs) and non-APPs who are involved in mapping Lesotho. They communicate through cellphones WhatsApp group to share information about everything that is related to Mapping through the use OpenStreetMap.
