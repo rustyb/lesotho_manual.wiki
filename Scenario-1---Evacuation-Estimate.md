@@ -67,24 +67,15 @@ create table in_reserve1 as
 );
 ```
 
-create buffers for stream and river
+
+Count how many buildings in each buffer are located in each district:
 
 ```sql
-CREATE TABLE river_stream_buffer AS (
-SELECT waterway, ST_Union (ST_Buffer (way, CASE WHEN waterway = 'river' THEN 200 WHEN waterway = 'stream' THEN 50 END))
-FROM les_waterways
-```
-IF YOU WANT THE QUERY TO RUN REALLY FAST
-```sql
-DROP INDEX IF EXISTS buffer_index;
-CREATE INDEX les_waterways_index ON les_waterways USING GIST (way);
-
-```
-find all buildings in the zone
-```sql
-SELECT lb.way, lb.building
-FROM les_buildings as lb, river_stream_buffer as rsb
-WHERE ST_Intersects  (lb.way , rsb.st_buffer)
+SELECT 	rs.waterway, ds.name, count(*)
+from 	in_reserve1 as rs, 
+	planet_osm_polygon as ds
+where 	admin_level = '5' AND ST_intersects(rs.way, ds.way) 
+group by ds.name, rs.waterway
 ```
 
 ## Results
