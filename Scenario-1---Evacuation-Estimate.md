@@ -58,11 +58,11 @@ Find which reservation does each building fall into for evacuation purposes:
 
 ```sql
 CREATE INDEX buffer_index ON river_buffers USING GIST (buffer_way);
-create table in_reserve1 as 
+create table in_reserve as 
 	(select pl.building, pl.way, rb.waterway 
 		from planet_osm_polygon as pl, 
-			 river_buffers1 as rb
-		where ST_intersects(pl.way, rb.st_buffer) and 
+			 river_buffers as rb
+		where ST_intersects(pl.way, buffer_way) and 
 		building is not null
 );
 ```
