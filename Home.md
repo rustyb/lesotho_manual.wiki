@@ -4,7 +4,7 @@
 2. [Getting Started with OSM - Id](https://github.com/rustyb/lesotho_manual/wiki/Getting-Started-with-OSM)
 3. Advanced use of OSM (JOSM)
     - [Advanced editing](http://wiki.openstreetmap.org/wiki/JOSM/Advanced_editing)
-    - [JOSM keyboard shortcuts](https://josm.openstreetmap.de/wiki/DevelopersGuide/ShortcutsList)
+    - [JOSM keyboard shortcuts](https://github.com/mapbox/mapping/wiki/JOSM-shortcuts)
 4. Face to face Training Guide
     - [APPs](https://github.com/rustyb/lesotho_manual/wiki/PROCEDURE-FOR-ASSISTANT-PHYSICAL-PLANNERS)
     - [Non APPs](https://github.com/rustyb/lesotho_manual/wiki/Training-Guide-Non-APPs)
