@@ -10,7 +10,7 @@
     - [Non APPs](https://github.com/rustyb/lesotho_manual/wiki/Training-Guide-Non-APPs)
 5. Online Engagement
     - [Your OSM user profile] (https://wiki.openstreetmap.org/wiki/User_Page_Design)
-    - Social Media [facebook](https://www.facebook.com/hashtag/maplesotho)(https://twitter.com/hashtag/map_lesotho)
+    - Social Media [facebook](https://www.facebook.com/hashtag/maplesotho),[Twitter](https://twitter.com/hashtag/map_lesotho)
  
     - The wordpress [blog](https://maplesotho.wordpress.com/)
 6. OSM Quality Assurance
