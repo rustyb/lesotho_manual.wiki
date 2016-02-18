@@ -1,21 +1,33 @@
-**STEP ONE **
+## STEP ONE
 1. Create new folder in your 'local disk' and name it 'osm';
 
 2. Make sure you have your computer connected to wifi;
 
 3. You first open 'http://www.geofabrik.de/' in that window you open 
-    (a)'Data', in Data window you open 'download server', then 
-    (b) 'Downloads' window will pop-up and you open 'http://download.geofabrik.de',
-    (c) 'OpenStreetMap Data Extracts' will appear and you open 'Africa' under the sub-region
-    (d) In Africa sub-region you look for 'Lesotho' and click on it and 
-    (e) In Lesotho window you open 'lesotho-latest.osm.pbf' and that file will be downloaded into your downloads folder,
-    (f) You then copy that file into your 'osm' folder in your local disk;
+
+    1. **'Data'**, in Data window you open *'download server'*, then 
+    2. **'Downloads'** window will pop-up and you open 'http://download.geofabrik.de',
+    3.  'OpenStreetMap Data Extracts' will appear and you open **'Africa'** under the sub-region
+    4.  In Africa sub-region you look for 'Lesotho' and click on it and 
+    5.  In Lesotho window you open '**lesotho-latest.osm.pbf**' and that file will be downloaded into your downloads folder,
+    6. You then copy that file into your '**osm**' folder in your local disk (C Drive);
 
 4.  Open your start menu and type cmd.exe
-     (a) 'Command prompt window' will come and you type,
-     (b) cd C:\osm and press 'enter' and type, osm2pgsql -c -d lesotho -H localhost -U postgres -P 5432 -S default.style 
-         --extra-attributes (the file you downloaded into your local disk) OR osm2pgsql -c -d lesotho -H localhost -U    
+     1. 'Command prompt window' will come and you type:
+     2. ```cd C:\osm``` and press **'enter'**. Next you should type the following
+
+```
+osm2pgsql -c -d lesotho -H localhost -U postgres -P 5432 -S default.style 
+         --extra-attributes (the file you downloaded into your local disk) 
+
+```
+**OR**
+```
+osm2pgsql -c -d lesotho -H localhost -U    
          postgres -P 5433 -S default.style --extra-attributes (the file you downloaded into your local disk)
+```
+
+## Next Steps
 
 5. The command will run and when it finishes, you open your (Postgres Admin III) on your start menu, its icon is    
    elephant's  head labelled (pgAdmin III)
