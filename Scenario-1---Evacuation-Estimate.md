@@ -39,21 +39,36 @@ SELECT building, way
 FROM planet_osm_polygon
 WHERE building is not NULL)
 ```
-create a buffer of waterways
+
+Create a buffer of each of the rivers and streams from the waterways table.
+
 ```sql
 create table river_buffers as (
 	select waterway, 
 			st_buffer(way, 
 					CASE WHEN waterway = 'river' THEN 200 
 					WHEN waterway = 'stream' THEN 50 END,
-					5)
+					5) as buffer_way
 	from les_waterways where ST_length(way) > 1000
 );
 ```
-* help for the above http://gis.stackexchange.com/questions/133958/use-st-buffer-with-a-conditional-distance-based-
-on-an-attribute
+* help for the above http://gis.stackexchange.com/questions/133958/use-st-buffer-with-a-conditional-distance-based-on-an-attribute
+
+Find which reservation does each building fall into for evacuation purposes:
+
+```sql
+CREATE INDEX buffer_index ON river_buffers USING GIST (buffer_way);
+create table in_reserve1 as 
+	(select pl.building, pl.way, rb.waterway 
+		from planet_osm_polygon as pl, 
+			 river_buffers1 as rb
+		where ST_intersects(pl.way, rb.st_buffer) and 
+		building is not null
+);
+```
 
 create buffers for stream and river
+
 ```sql
 CREATE TABLE river_stream_buffer AS (
 SELECT waterway, ST_Union (ST_Buffer (way, CASE WHEN waterway = 'river' THEN 200 WHEN waterway = 'stream' THEN 50 END))
@@ -63,7 +78,7 @@ IF YOU WANT THE QUERY TO RUN REALLY FAST
 ```sql
 DROP INDEX IF EXISTS buffer_index;
 CREATE INDEX les_waterways_index ON les_waterways USING GIST (way);
-CREATE INDEX buffer_index ON les_waterways USING GIST (way);
+
 ```
 find all buildings in the zone
 ```sql
