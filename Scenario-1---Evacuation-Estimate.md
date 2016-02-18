@@ -72,7 +72,7 @@ Count how many buildings in each buffer are located in each district:
 
 ```sql
 SELECT 	rs.waterway, ds.name, count(*)
-from 	in_reserve1 as rs, 
+from 	in_reserve as rs, 
 	planet_osm_polygon as ds
 where 	admin_level = '5' AND ST_intersects(rs.way, ds.way) 
 group by ds.name, rs.waterway
