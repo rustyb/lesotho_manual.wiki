@@ -6,7 +6,7 @@ FROM  planet_osm_polygon
 WHERE admin_level = '5' and name = 'Thaba-Tseka District'
 ```
 
-find all roads in the district Thaba-Tseka
+find primary and secondary roads in the district Thaba-Tseka
 ```sql
 CREATE TABLE dis_roads AS (
 SELECT highway, way
