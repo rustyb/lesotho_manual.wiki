@@ -14,7 +14,7 @@ help them create OSM accounts.
 
 STEP#1 PREPARATION
 -carryout a research about the group of people to be trained and study their behaviour towards mapping
--Set up all the equipment and logistics that are going to be used during the training. For example, venue, overhead projector, extension cords, internet connection which should be checked the day before training to avoid any complications that may arise so that they can be fixed beforehand
+-Set up all the equipment and logistics that are going to be used during the training. For example, venue, overhead projector, extension cords, internet connection which should be checked the day before training to avoid any complications that may arise so that they can be fixed beforehand. Under venue check the room is clean and free of people using it not involved in the training.
 
 STEP#2 ORIENTATION
 -Explain what a map is, then what OSM, its importance and why everyone should be engaged in mapping
@@ -43,4 +43,5 @@ STEP#5 PROGRESSION
 
 STEP#6 CONTINUITY
 -Give general overview of how the training went
--Make plans of how trainees will continue mapping even without the presence of trainee
+-Make plans of how trainees will continue mapping even without the presence of trainer
+-Set a next date for further training or contact of whatever sort is necessary
