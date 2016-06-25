@@ -9,3 +9,5 @@ Follow issue to figure out how to add building classification to tiles - https:/
 ## Getting setup
 - [Download Lesotho](https://osm2vectortiles-downloads.os.zhdk.cloud.switch.ch/v2.0/extracts/lesotho.mbtiles)
 - [Follow Guide](http://osm2vectortiles.org/docs/getting-started/)
+
+You should really check this out
