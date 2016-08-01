@@ -31,3 +31,22 @@ Following this initial basic profile you must also document what you feel are th
 - main planning issues for your chosen area.
 - Then you must rank them in order of priority
 - Finally you should suggest ways in which data from OSM could help support solving these issues.
+
+## Other requirements
+- You must detail what day you extracted your OSM data, if you have a link to the exact file.
+- You should do your best to make the whole process repeatable.
+- You should think of this as the preparatory work for you to use as a workshop to teach your colleagues. The winning team will have 1 day during our next visit to train people on how to make a profile.
+- Bonus points if you can figure out how to create a web map to show some of your analysis.
+- At a minimum a number of PDF maps must be prepared using QGIS.
+
+# Final Comments
+This will not be easy, it's going to be hard. It will hurt your head. But it will be totally worth it.
+
+There will be a prize but MafomeB has yet to figure out what exactly it is yet.
+
+## Resources
+- [Geofabrik Lesotho Downloads](http://download.geofabrik.de/africa/lesotho.html)
+- [OSM QA Tiles](https://osmlab.github.io/osm-qa-tiles/country.html) - tiled versions of OSM data very useful for analysis
+- [Github Help](https://help.github.com/)
+- [The MapLesotho Wiki](https://github.com/rustyb/lesotho_manual/wiki/)
+- [Various QGIS Tutorials](http://www.qgistutorials.com/en/index.html)
