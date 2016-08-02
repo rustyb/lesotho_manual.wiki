@@ -51,7 +51,7 @@ This will not be easy, it's going to be hard. It will hurt your head. But it wil
 
 There will be a prize but MafomeB isn't allowed say what that prize is just yet. The prize has to be used in some way to help #MapLesotho
 
-The following people have "advanced skills" and may not team up together: Mats'eliso Thobei, Seitebatso Mohlatsa, Tsholo Tsholo Khoanyane, and Refiloe Semethe. APPs who attended training were shown the fundamentals of this sort of work: these people may form any part of any other team.
+The following people have "advanced skills" and may not team up together: Mats'eliso Thobei, Seitebatso Mohlatsa, Tsholo Tsholo Khoanyane, Mpaleng Oliphant and Refiloe Semethe. APPs who attended training were shown the fundamentals of this sort of work: these people may form any part of any other team.
 
 ## Resources
 - [Geofabrik Lesotho Downloads](http://download.geofabrik.de/africa/lesotho.html)
