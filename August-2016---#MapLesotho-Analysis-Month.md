@@ -1,6 +1,6 @@
 # MapLesotho Analysis Month
 
-We love to find examine and pour over statistics around mapping at **#MapLesotho** but let's not forget the main aim, which is to support Spatial Planning with the support of data from #MapLesotho. 
+We love to find, examine and pour over statistics measuring the mapping effort for **#MapLesotho**. But,.. let's not forget the main aim, which is to support evidence driven Spatial Planning by providing loads of Spatial Data that exists in openstreetmap because of #MapLesotho. 
 
 **The purpose of this competition is to create a profile of an area of your choice in Lesotho.**
 
