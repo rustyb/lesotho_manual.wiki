@@ -59,3 +59,8 @@ The following people have "advanced skills" and may not team up together: Mats'e
 - [Github Help](https://help.github.com/)
 - [The MapLesotho Wiki](https://github.com/rustyb/lesotho_manual/wiki/)
 - [Various QGIS Tutorials](http://www.qgistutorials.com/en/index.html)
+
+## Learning
+- [CodeAcademy - SQL Course (FREE 3 hours)](https://www.codecademy.com/learn/learn-sql)
+- [Learn SQL Course (FREE 3 hours)](https://www.codeschool.com/courses/try-sql) - requires internet.
+- [Introduction to SQL and PostGIS in CartoDB](https://gist.github.com/ohasselblad/721c7de3cff591635257) - good for seeing queries and their results.
