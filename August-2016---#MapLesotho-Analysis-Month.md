@@ -10,6 +10,8 @@ We love to find, examine and pour over statistics measuring the mapping effort f
    - Teams can be formed from within, or combining districts/city.
 
    1. **INSERT TEAMS AND PEOPLE HERE**
+   - QN Analysis Kombat
+       Members: Fifiqn,Montshyqn and Stanley Makhanya
 - There must be a minimum of 3 teams. 
 - Deadline for submissions is **31st August 2016 @ 23h00 UTC**.
 - All steps to perform the analysis must be documented and repeatable by MafomeB.
