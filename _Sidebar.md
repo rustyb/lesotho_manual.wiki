@@ -6,4 +6,5 @@
 
 **How we communicate**
   - [Whatsapp Groups](./Whatsapp)
+  - [Social Media](./Social-Media)
   - [Wordpress](./Wordpress)
