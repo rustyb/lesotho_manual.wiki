@@ -1,4 +1,4 @@
-#CURRENT COMP: [August 2016 #MapLesotho Analysis Month](https://github.com/rustyb/lesotho_manual/wiki/August-2016---%23MapLesotho-Analysis-Month)
+#CURRENT COMP:<br> JOIN THE [August 2016 #MapLesotho Analysis Month](https://github.com/rustyb/lesotho_manual/wiki/August-2016---%23MapLesotho-Analysis-Month)
 
 **Welcome to the lesotho_manual wiki!**
 
