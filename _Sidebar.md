@@ -4,6 +4,9 @@
 **MapLesotho Aims**
 - [How we're going to finish the map](./PROCEDURE-FOR-ASSISTANT-PHYSICAL-PLANNERS)
 
+**Analysis**
+- [Analysis using OSM](./Analysis-using-OSM)
+
 **How we communicate**
   - [Whatsapp Groups](./Whatsapp)
   - [Social Media](./Social-Media)
