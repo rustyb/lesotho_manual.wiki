@@ -1,0 +1,1 @@
+[Home](https://github.com/rustyb/lesotho_manual/wiki)
