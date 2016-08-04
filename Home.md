@@ -27,5 +27,12 @@
     - [All of OSM](http://www.openstreetmap.org/stats/data_stats.html)
     - [Your heatmap](http://yosmhm.neis-one.org/#)
     - [OSM fight](http://osmfight.neis-one.org/)
-9.  
+9.  Teams Submissions
+    -QN Analysis Kombat: 
+         (Members) Fifiqn
+                   Montshyqn
+                   Stanley Makhanya
+
+         
+
      
