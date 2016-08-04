@@ -12,6 +12,11 @@ We love to find, examine and pour over statistics measuring the mapping effort f
    1. **INSERT TEAMS AND PEOPLE HERE**
    - QN Analysis Kombat.
        (Members): Fifiqn,Montshyqn and Stanley Makhanya
+
+   TT/LSPP Analysis Team
+      •Lipalesa Sebilo
+      •Pheello Ramotubei
+      •Khahliso Maphathe
 - There must be a minimum of 3 teams. 
 - Deadline for submissions is **31st August 2016 @ 23h00 UTC**.
 - All steps to perform the analysis must be documented and repeatable by MafomeB.
