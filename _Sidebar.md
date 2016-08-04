@@ -1,1 +1,3 @@
-- [How we communicate](./communication)
+* How we communicate
+  - [Whatsapp Groups](./Whatsapp)
+  - [Wordpress](./Wordpress)
