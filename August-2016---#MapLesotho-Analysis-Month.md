@@ -18,6 +18,11 @@ We love to find, examine and pour over statistics measuring the mapping effort f
       •Lipalesa Sebilo
       •Pheello Ramotubei
       •Khahliso Maphathe
+
+   - **Lioli Analysis Team**
+      * Mahali Matsepe-Khalane aka NickyQN
+      * Mzwandile Thokoane aka nuts2001
+
 - There must be a minimum of 3 teams. 
 - Deadline for submissions is **31st August 2016 @ 23h00 UTC**.
 - All steps to perform the analysis must be documented and repeatable by MafomeB.
