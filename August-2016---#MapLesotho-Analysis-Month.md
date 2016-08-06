@@ -10,14 +10,15 @@ We love to find, examine and pour over statistics measuring the mapping effort f
    - Teams can be formed from within, or combining districts/city.
 
    1. **INSERT TEAMS AND PEOPLE HERE**
-   - QN Analysis Kombat.
-       (Members): Fifiqn,Montshyqn and Stanley Makhanya
+   - **QN Analysis Kombat**
+      * Fifiqn
+      * MontshyQN
+      * Stanley Makhanya
 
-   - TT/LSPP Analysis Team
-
-      •Lipalesa Sebilo
-      •Pheello Ramotubei
-      •Khahliso Maphathe
+   - **TT/LSPP Analysis Team**
+      * Lipalesa Sebilo
+      * Pheello Ramotubei
+      * Khahliso Maphathe
 
    - **Lioli Analysis Team**
       * Mahali Matsepe-Khalane aka NickyQN
