@@ -28,7 +28,7 @@ We love to find, examine and pour over statistics measuring the mapping effort f
       * Mzwandile Thokoane aka nuts2001
       * Seitebatso Mohlatsa eponymous
 
-_ADD MORE TEAMS HERE BEFORE 2300 on MONDAY THE 8th AUG_
+_>>>>>>>>>>>>>>>>>>>>>ADD MORE TEAMS HERE BEFORE 2300 on MONDAY THE 8th AUG<<<<<<<<<<<<<<<<<<<<<<<<<_
 
 
 - There must be a minimum of 3 teams. 
