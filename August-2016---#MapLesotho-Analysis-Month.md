@@ -85,3 +85,20 @@ The following people have "advanced skills" and may not team up together: Mats'e
 ---
 
 # Phase 1: Areas
+
+Each team must insert a link to a geojson file outlining the boundary of the area they will survey.
+- it must be a geojson file stored on github (set up a team repository, all members must be made collaborators / upload to gist.github.com)
+- must be of geometry type Polygon / MultiPolygon
+- Using coordinates in the projection: EPSG426/WGS84
+- the feature must include the following attributes:
+- **Dealine for response is Wednesday 10th @ 23h00 UTC**
+- Fill in the links below the code snippet.
+```json
+{
+	"name": "Area name",
+	"area": "Area in hectares of chosen area",
+	"centre_point": "centroid point of the polygon should be an array = [Lng, Lat]",
+	"perimeter": "The perimeter of the shape in metres. Should be a number",
+	"team": "Name of the team using this area"
+}
+```
