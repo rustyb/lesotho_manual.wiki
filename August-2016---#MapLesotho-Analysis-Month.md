@@ -1,4 +1,8 @@
+
 # MapLesotho Analysis Month
+
+**Contents**
+- [Phase 1: Areas](#phase-1-areas)
 
 We love to find, examine and pour over statistics measuring the mapping effort for **#MapLesotho**. But,.. let's not forget the main aim, which is to support evidence driven Spatial Planning by providing loads of Spatial Data that exists in openstreetmap because of #MapLesotho. All the mapping data is of little use unless a large number of people in Lesotho know how to extract it and use it.
 
@@ -9,17 +13,14 @@ We love to find, examine and pour over statistics measuring the mapping effort f
    - Teams must be added to this wiki before **8th August 2016**.
    - Teams can be formed from within, or combining districts/city.
 
-   1. **INSERT TEAMS AND PEOPLE HERE**
    - **QN Analysis Kombat**
       * Fifiqn
       * MontshyQN
       * Stanley Makhanya
-
    - **TT/LSPP Analysis Team**
       * Lipalesa Sebilo
       * Pheello Ramotubei
       * Khahliso Maphathe
-
    - **Lioli Analysis Team**
       * Mahali Matsepe-Khalane aka NickyQN
       * Mzwandile Thokoane aka nuts2001
@@ -80,3 +81,7 @@ The following people have "advanced skills" and may not team up together: Mats'e
 - [CodeAcademy - SQL Course (FREE 3 hours)](https://www.codecademy.com/learn/learn-sql)
 - [Learn SQL Course (FREE 3 hours)](https://www.codeschool.com/courses/try-sql) - requires internet.
 - [Introduction to SQL and PostGIS in CartoDB](https://gist.github.com/ohasselblad/721c7de3cff591635257) - good for seeing queries and their results.
+
+---
+
+# Phase 1: Areas
