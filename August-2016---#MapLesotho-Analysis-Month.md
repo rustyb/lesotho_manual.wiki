@@ -13,18 +13,22 @@ We love to find, examine and pour over statistics measuring the mapping effort f
    - Teams must be added to this wiki before **8th August 2016**.
    - Teams can be formed from within, or combining districts/city.
 
-   - **QN Analysis Kombat**
+   - ****QN Analysis Kombat****
       * Fifiqn
       * MontshyQN
       * Stanley Makhanya
-   - **TT/LSPP Analysis Team**
+
+   - ****TT/LSPP Analysis Team****
       * Lipalesa Sebilo
       * Pheello Ramotubei
       * Khahliso Maphathe
-   - **Lioli Analysis Team**
+
+   - ****Lioli Analysis Team****
       * Mahali Matsepe-Khalane aka NickyQN
       * Mzwandile Thokoane aka nuts2001
       * Seitebatso Mohlatsa eponymous
+
+_ADD MORE TEAMS HERE BEFORE 2300 on MONDAY THE 8th AUG_
 
 
 - There must be a minimum of 3 teams. 
