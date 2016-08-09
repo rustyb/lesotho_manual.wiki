@@ -28,6 +28,8 @@ We love to find, examine and pour over statistics measuring the mapping effort f
       * Mzwandile Thokoane aka nuts2001
       * Seitebatso Mohlatsa eponymous
 
+   the team will work in the following area: https://gist.github.com/Nuts2001/1fbccb60d8579f7f68ff98b8ded556f9
+
   - ****De_Queen's👑 Analysis Team****
       * Tshedy Thobei 
       * Lineo Mothae 
