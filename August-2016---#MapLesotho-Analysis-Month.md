@@ -27,9 +27,6 @@ We love to find, examine and pour over statistics measuring the mapping effort f
       * Mahali Matsepe-Khalane aka NickyQN
       * Mzwandile Thokoane aka nuts2001
       * Seitebatso Mohlatsa eponymous
-
-   the team will work in the following area: https://gist.github.com/Nuts2001/1fbccb60d8579f7f68ff98b8ded556f9
-
   - ****De_Queen's👑 Analysis Team****
       * Tshedy Thobei 
       * Lineo Mothae 
@@ -113,3 +110,5 @@ Each team must insert a link to a geojson file outlining the boundary of the are
 	"team": "Name of the team using this area"
 }
 ```
+
+- Liolli Team -> [Area Map](https://gist.github.com/Nuts2001/1fbccb60d8579f7f68ff98b8ded556f9)
