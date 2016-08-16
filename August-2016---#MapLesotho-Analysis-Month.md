@@ -112,3 +112,17 @@ Each team must insert a link to a geojson file outlining the boundary of the are
 ```
 
 - Liolli Team -> [Area Map](https://gist.github.com/Nuts2001/1fbccb60d8579f7f68ff98b8ded556f9)
+
+---
+
+# Phase 2: Extract your area from OSM data
+
+1. Download a extract of openstreemap from geofabrik (look on the wiki to find out how).
+2. Write in new file in your respective repositories the commands required to extract the OSM file into a Postgres database. No need to include the download just the link and the date of the link.
+3. Using the polygon of your area, extract every osm feature (line, point, area) to seperate tables covering just your study area. (possible help [here](http://rustyb.github.io/lesotho_manual/update/2015/02/19/extract-your-district.html), [here](http://www.postgis.org/docs/ST_GeomFromGeoJSON.html) and [here](http://gis.stackexchange.com/questions/178853/checking-if-point-is-inside-a-geojson-polygon-using-postgis)....
+4. Now that you have tables extracted, i need to know the following about your area:
+  - How many buildings
+  - length of all roads
+  - count and area of each type of landuse.
+
+**Deadline Friday 19th August 23h00 GMT.** (Questions will only be answered via slack at maplesotho.slack.com/messages/analysis/)
