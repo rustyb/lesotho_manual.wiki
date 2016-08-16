@@ -125,4 +125,4 @@ Each team must insert a link to a geojson file outlining the boundary of the are
   - length of all roads
   - count and area of each type of landuse.
 
-**Deadline Friday 19th August 23h00 GMT.** (Questions will only be answered via slack at maplesotho.slack.com/messages/analysis/)
+**Deadline Friday 19th August 23h00 GMT.** (Questions will only be answered via slack at https://maplesotho.slack.com/messages/analysis/)
